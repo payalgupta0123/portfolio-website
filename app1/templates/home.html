@@ -1,0 +1,56 @@
+{% extends 'main.html' %}
+{% block content %}
+<div class="content">
+    <h2>Hello, I'm Payal Gupta</h2>
+    <h5 class="p2">Python Fullstack Developer</h5>
+    <div class="about">
+        <div class="about1">
+            <h3>About</h3>
+            <p class="p2">Full Stack Python Developer fresher with hands-on experience in building end-to-end web
+                applications using React, JavaScript, Python, Django, and Django REST Framework. Experienced
+                in owning complete features including UI development, REST API design, authentication, and
+                database integration. Strong understanding of clean code, scalable architectures, and real-world
+                product workflows.</p>
+        </div>
+        <div class="image1">
+            <img src="https://static.vecteezy.com/system/resources/previews/009/292/244/original/default-avatar-icon-of-social-media-user-vector.jpg"
+                alt="">
+        </div>
+    </div>
+
+    <div class="skills">
+        <h3>Skills</h3>
+        <div class="set">
+            <section>Python</section>
+            <section>Django</section>
+            <section>HTML</section>
+            <section>CSS</section>
+            <section>JAVASCRIPT</section>
+            <section>React.js</section>
+            <section>SQL</section>
+            <section>Tailwind CSS</section>
+        </div>
+    </div>
+
+    <div class="project">
+        <h3>Projects</h3>
+        <main>
+            <h5>Task Management System</h5>
+            <p>Web-based task management system for normal users and admin users.</p>
+            <a href="{% url 'project' %}" class="p1">View Project</a>
+        </main>
+        <main>
+            <h5>ShopSphere</h5>
+            <p>Web-based e-commerce application that allows users to browse products, filter by categories, search
+                items, and manage a shopping cart.</p>
+            <a href="{% url 'project' %}" class="p1">View Project</a>
+        </main>
+    </div>
+    <div class="contact">
+        <h3>contact</h3>
+        <p class="p2">You can reach me at <b><i>payalgupta02057@gmail.com</i></b></p>
+    </div>
+
+</div>
+
+{% endblock content %}
